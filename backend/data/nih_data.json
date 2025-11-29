@@ -1,0 +1,35 @@
+{
+  "entries": [
+    {
+      "title": "Garlic and Health",
+      "content": "Garlic contains compounds with potential antimicrobial properties. However, there is no scientific evidence that garlic can cure cancer or replace medical treatment.",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4103721/",
+      "category": "remedies"
+    },
+    {
+      "title": "Vitamin C and Immune Function",
+      "content": "Vitamin C plays a role in immune function, but taking high doses does not prevent the common cold or flu. A balanced diet provides adequate vitamin C for most people.",
+      "url": "https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/",
+      "category": "supplements"
+    },
+    {
+      "title": "Coffee and Heart Health",
+      "content": "Moderate coffee consumption (3-4 cups per day) is generally safe and may have some health benefits. Excessive consumption may cause side effects.",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5696634/",
+      "category": "nutrition"
+    },
+    {
+      "title": "Depression and Vitamin D",
+      "content": "Vitamin D deficiency may be associated with depression in some individuals, but supplementation alone is not a treatment for depression. Professional mental health care is essential.",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6970300/",
+      "category": "mental_health"
+    },
+    {
+      "title": "Antibiotics and Infections",
+      "content": "Antibiotics are effective against bacterial infections but do not work against viral infections like the flu or common cold. Misuse contributes to antibiotic resistance.",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK535443/",
+      "category": "drugs"
+    }
+  ]
+}
+

@@ -1,0 +1,35 @@
+{
+  "entries": [
+    {
+      "title": "COVID-19 Prevention and Treatment",
+      "content": "COVID-19 can be prevented through vaccination, mask-wearing, hand hygiene, and physical distancing. Treatment depends on severity and should be guided by healthcare professionals.",
+      "url": "https://www.who.int/emergencies/diseases/novel-coronavirus-2019",
+      "category": "pandemic"
+    },
+    {
+      "title": "Vaccine Safety and Efficacy",
+      "content": "Vaccines undergo rigorous testing and monitoring. They are one of the most effective public health interventions for preventing infectious diseases.",
+      "url": "https://www.who.int/health-topics/vaccines-and-immunization",
+      "category": "vaccines"
+    },
+    {
+      "title": "Antibiotic Resistance",
+      "content": "Antibiotics should only be used when prescribed by healthcare professionals. Overuse and misuse contribute to antibiotic resistance, making infections harder to treat.",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance",
+      "category": "drugs"
+    },
+    {
+      "title": "Nutrition and Health",
+      "content": "A balanced diet rich in fruits, vegetables, whole grains, and lean proteins supports overall health. No single food or supplement can cure diseases.",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+      "category": "nutrition"
+    },
+    {
+      "title": "Traditional Medicine",
+      "content": "While some traditional remedies may have benefits, they should complement, not replace, evidence-based medical treatment. Consult healthcare providers before use.",
+      "url": "https://www.who.int/traditional-complementary-integrative-medicine/about/en/",
+      "category": "remedies"
+    }
+  ]
+}
+
